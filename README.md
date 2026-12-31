@@ -1,4 +1,4 @@
-# FoodRescue — Surplus Food Donation & Management Platform
+# FoodRescue - Surplus Food Donation & Management Platform
 
 ## 1. Project Title and Overview
 
